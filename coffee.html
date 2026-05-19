@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filtro Coffee</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5e6d3;
+        }
+
+
+        .navi {
+            position: absolute;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 50px;
+            color: white;
+        }
+
+        .navi a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: white;
+        }
+
+        .sign1 {
+            background-color: #c47a5c;
+            border-radius: 5px;
+            font-size: 15px;
+            padding: 5px;
+
+        }
+
+        .sign2 {
+            background-color: #c47a5c;
+            border-radius: 5px;
+            font-size: 15px;
+            padding: 5px;
+
+        }
+
+
+        .head {
+            height: 90vh;
+            background: url('./BG.jpg') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .head h1 {
+            font-size: 50px;
+        }
+
+        .head button {
+            margin-top: 15px;
+            padding: 12px 25px;
+            background: #c47a5c;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            cursor: pointer;
+        }
+
+
+        .section {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            align-content: space-evenly;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .card {
+            width: 220px;
+            background: #c47a5c;
+            padding: 15px;
+            border-radius: 15px;
+            color: rgb(255, 255, 255);
+            text-justify: auto;
+
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+
+        .brands {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .brands img {
+            width: 150px;
+            height: 150px;
+        }
+
+        .footer {
+            background: #b77a5a;
+            color: white;
+            padding: 40px;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .footer div {
+            margin: 10px;
+        }
+
+        .sg {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .bord {
+            display: flex;
+        }
+        .homi{
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+        }
+        
+    </style>
+
+</head>
+
+<body>
+
+    <div class="navi">
+        <h2>Filtro</h2>
+        <div class="homi">  
+            <a href="#">Home</a>
+            <a href="#">Explore</a>
+            <a href="#">Brands</a>
+            <a href="#">Contact</a>
+        </div>
+        <div class="sg12">
+            <a href="#" style="background-color: #9c4928; border-radius: 5px; padding: 5px;  "> Sign up </a>
+            
+            <a href="#" style="background-color: #9c4928; border-radius: 5px; padding: 5px;">Get the app <i class="fa-brands fa-apple"></i></a>
+        </div>
+    </div>
+
+
+    <div class="head">
+        <h1>Power up with coffee</h1>
+        <p>Start your exciting day with a cup of Brew Coffee</p>
+        <button>Explore Us</button>
+    </div>
+
+    <div class="section">
+        <div class="bord">
+            <div style="border: solid rgb(170, 96, 0); display: flex; width: 600px;height: 1px;"> </div>
+            <div>
+                <h2>Explore the Coffee World</h2>
+            </div>
+            <div style="border: solid rgb(170, 96, 0); display: flex; width: 600px; height: 1px;"> </div>
+        </div>
+
+
+
+        <div class="cards">
+            <div class="card">
+                <img src="./Coffee.png">
+                <h3>Cappuccino</h3>
+                <h4 style="font-size: 8px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate neque
+                    tenetur recusandae nobis natus earum ducimus cumque odit mollitia hic, iusto harum tempore porro,
+                    sapiente deserunt nostrum fuga quidem dolore?</h4>
+                <p>$8.60</p>
+                <button style="background-color: #9c4928; padding: 5px; border-radius: 5px;color: white;">
+                    <p>Buy now</p>
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="./unsplash_F-6v14W67Ak.png">
+                <h3>Mocha</h3>
+                <h4 style="font-size: 8px;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nisi veritatis
+                    labore molestias recusandae praesentium autem mollitia aliquam! Veniam sint repudiandae atque ipsa
+                    dolores enim quibusdam odio aspernatur recusandae. Atque, esse.</h4>
+                <p>$9.20</p>
+                <button style="background-color:  #9c4928; padding: 5px; border-radius: 5px;color: white;">
+                    <p>Buy now</p>
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="./unsplash_TvXpVcgi9nw.png">
+                <h3>Latte</h3>
+                <h4 style="font-size: 8px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit eligendi
+                    dolor ducimus. Cupiditate voluptatum, neque laboriosam, minima consequatur necessitatibus debitis
+                    iure rem atque sit iusto quas nostrum in odit vitae.</h4>
+                <p>$11.40</p>
+                <button style="background-color:  #9c4928; padding: 5px; border-radius: 5px; color: white;">
+                    <p>Buy now</p>
+                </button>
+
+            </div>
+
+            <div class="card">
+                <img src="./unsplash_L-sm1B4L1Ns.png">
+                <h3>Cold Java</h3>
+                <h4 style="font-size: 8px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque aspernatur
+                    iste cumque molestias eos obcaecati molestiae odit porro iusto itaque fuga, commodi aut nisi officia
+                    architecto. Repellat voluptatem quidem maiores?</h4>
+                <p>$6.40</p>
+                <button style="background-color: #9c4928; padding: 5px; border-radius: 5px; color: white;">
+                    <p>Buy now</p>
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="section">
+        <div class="bord">
+            <div style="border: solid rgb(170, 96, 0); display: flex; width: 600px;height: 1px;"> </div>
+            <div>
+                <h2>Brands We Work With</h2>
+            </div>
+            <div style="border: solid rgb(170, 96, 0); display: flex; width: 600px; height: 1px;"> </div>
+        </div>
+
+        <div class="brands">
+            <img src="./Stackbuks logo.png">
+            <img src="./Nescafe-Logo.png">
+            <img src="./Tim hortins.png">
+            <img src="./Dunkin Donuts.png">
+        </div>
+    </div>
+    <div class="footer">
+        <div class="bord">
+            <div style="border: solid rgb(255, 232, 202); display: flex; width: 580px;height: 1px;"> </div>
+            <div>
+                <h3 style="text-align:center;">Get in Touch with Us</h3>
+            </div>
+            <div style="border: solid rgb(255, 232, 202); display: flex; width: 580px; height: 1px;"> </div>
+        </div>
+
+
+        <div class="footer-container">
+            <div>
+                <h4>Merchandise</h4>
+                <p>T-shirts</p>
+                <p>Caps</p>
+            </div>
+
+            <div>
+                <h4>Franchise</h4>
+                <p>Coffee Outlet</p>
+                <p>Coffee Vending Machine</p>
+                <p>Contact Us</p>
+            </div>
+
+            <div>
+                <h4>About</h4>
+                <p>Promotions</p>
+                <p>Customer Care</p>
+                <p>Legal Information</p>
+                <p>Achievements </p>
+                <p>Careers</p>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <div style="text-align:center; margin-top:20px; font-size:25px;">
+                    <div class="logo"> 
+                    <i class="fa-brands fa-instagram" style="margin:10px;"></i>
+                    <i class="fa-brands fa-facebook" style="margin:10px;"></i>
+                    <i class="fa-brands fa-twitter" style="margin:10px;"></i>
+                    <i class="fa-brands fa-pinterest" style="margin:10px;"></i>
+                    
+        
+                    
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <p style="text-align:center; margin-top:20px;">© Filtro All Rights Reserved</p>
+    </div>
+
+</body>
+
+</html>
